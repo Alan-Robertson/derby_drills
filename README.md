@@ -1,6 +1,6 @@
 # Derby Drills
 
-This repo contains a collection of derby drills that I am adding to periodically.
+This repo contains a collection of roller derby drills that I am adding to periodically.
 
 
 Occasionally drills are collected into a training session in the sessions folder. 
